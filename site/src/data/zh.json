@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:53:09Z",
-  "feed": "topics",
+  "generated_at": "2026-12-04T23:34:02Z",
+  "feed": "visible",
   "videos": {
     "d-7o9xYp7eE": {
       "title_zh": "别跟警察说话",
@@ -48214,16 +48214,1564 @@
       "youtube_comment_units": 0,
       "updated_at": "2026-12-04T20:53:09Z",
       "source_basis": "title+description"
+    },
+    "DrMw8fOxTGk": {
+      "title_zh": "我尝遍了每个国家最棒的餐厅",
+      "blurb_zh": "作者与S.Pellegrino合作，探访世界各地的一些顶级餐厅。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 459,
+        "completion_tokens": 36,
+        "total_tokens": 495,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 459
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 459,
+        "completion_tokens": 36,
+        "total_tokens": 495,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 459
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:32:55Z",
+      "source_basis": "title+description"
+    },
+    "46VcACEcuEY": {
+      "title_zh": "我女儿感人的17岁生日惊喜",
+      "blurb_zh": "视频展示女儿17岁生日收到惊喜礼物时的感人时刻。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 553,
+        "completion_tokens": 33,
+        "total_tokens": 586,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 553
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 553,
+        "completion_tokens": 33,
+        "total_tokens": 586,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 553
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:32:56Z",
+      "source_basis": "title+description"
+    },
+    "UPvhUOjdW0o": {
+      "title_zh": "他的聊天室说他胖，于是我帮他健身",
+      "blurb_zh": "我收到Agent的求助，飞到他身边帮他在90天内健身，以惊艳他的聊天室。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 514,
+        "completion_tokens": 42,
+        "total_tokens": 556,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 514
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 514,
+        "completion_tokens": 42,
+        "total_tokens": 556,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 514
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:32:57Z",
+      "source_basis": "title+description"
+    },
+    "qL8AB1svAB8": {
+      "title_zh": "最后一个在学校被找到的人获胜",
+      "blurb_zh": "视频标题为“最后一个在学校被找到的人获胜”，描述中介绍了唇彩产品和Netflix",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 559,
+        "completion_tokens": 40,
+        "total_tokens": 599,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 559
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 559,
+        "completion_tokens": 40,
+        "total_tokens": 599,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 559
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:32:58Z",
+      "source_basis": "title+description"
+    },
+    "vmUzrN1S4aY": {
+      "title_zh": "在罪恶都市驾驶超级跑车竞速！| GTA 6 实机演示 #6",
+      "blurb_zh": "GTA 6 实机演示第六集，在罪恶都市驾驶超级跑车竞速。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 440,
+        "completion_tokens": 54,
+        "total_tokens": 494,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 440
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 440,
+        "completion_tokens": 54,
+        "total_tokens": 494,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 440
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:00Z",
+      "source_basis": "title+description"
+    },
+    "ChRyKN4fYJg": {
+      "title_zh": "这只猫乞求躲藏，土拨鼠却说不行",
+      "blurb_zh": "蒙古草原上，兔狲遭金雕追捕，想躲进土拨鼠洞穴却被拒之门外。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 468,
+        "completion_tokens": 49,
+        "total_tokens": 517,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 468
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 468,
+        "completion_tokens": 49,
+        "total_tokens": 517,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 468
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:01Z",
+      "source_basis": "title+description"
+    },
+    "OQB-IVxtoCs": {
+      "title_zh": "我为Bella剃了光头..",
+      "blurb_zh": "我为Bella剃了光头，并呼吁大家向她表达关爱与支持。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 237,
+        "completion_tokens": 35,
+        "total_tokens": 272,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 237
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 237,
+        "completion_tokens": 35,
+        "total_tokens": 272,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 237
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:02Z",
+      "source_basis": "title+description"
+    },
+    "xI0Dw6DSK-g": {
+      "title_zh": "前台看到她的名字后笑了——那名字就在她身后的墙上",
+      "blurb_zh": "她报出姓名，前台发现墙上钢字正是同名，而她正是公司创始人。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 43,
+        "total_tokens": 489,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 318
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 43,
+        "total_tokens": 489,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 318
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:03Z",
+      "source_basis": "title+description"
+    },
+    "CK5NvYXZqdE": {
+      "title_zh": "和兄弟锁在一起，你能坚持多久？",
+      "blurb_zh": "Anazala家庭在真实监狱中与家人一起被困，挑战与兄弟锁在一起能坚持多久。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 350,
+        "completion_tokens": 43,
+        "total_tokens": 393,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 222
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 350,
+        "completion_tokens": 43,
+        "total_tokens": 393,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 222
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:04Z",
+      "source_basis": "title+description"
+    },
+    "6gEFZ26VYXg": {
+      "title_zh": "我测试了最酷的3D打印作品",
+      "blurb_zh": "作者测试了25个网上最酷最热门的3D打印作品，并按等级从金到垃圾进行排名。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 562,
+        "completion_tokens": 47,
+        "total_tokens": 609,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 434
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 562,
+        "completion_tokens": 47,
+        "total_tokens": 609,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 434
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:05Z",
+      "source_basis": "title+description"
+    },
+    "zBV4TmOiDrY": {
+      "title_zh": "我在孤儿院有自己的房间 - 完整版",
+      "blurb_zh": "讲述我在孤儿院拥有自己房间的经历的完整视频。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 33,
+        "total_tokens": 325,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 164
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 33,
+        "total_tokens": 325,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 164
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:06Z",
+      "source_basis": "title+description"
+    },
+    "f0gQOiAYkuQ": {
+      "title_zh": "我揭穿了世界上最邪恶的保姆！（第二部分）",
+      "blurb_zh": "弗拉德和朋友们再次揭穿世界上最邪恶的保姆，她向孩子们隐瞒了什么？",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 212,
+        "completion_tokens": 40,
+        "total_tokens": 252,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 212
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 212,
+        "completion_tokens": 40,
+        "total_tokens": 252,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 212
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:07Z",
+      "source_basis": "title+description"
+    },
+    "XgIpc_kWIwo": {
+      "title_zh": "排位赛集锦 | 2026卡塔尔大奖赛",
+      "blurb_zh": "2026赛季倒数第二站卡塔尔大奖赛排位赛集锦，揭晓杆位归属。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 47,
+        "total_tokens": 320,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 145
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 273,
+        "completion_tokens": 47,
+        "total_tokens": 320,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 145
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:09Z",
+      "source_basis": "title+description"
+    },
+    "7EI7gQ5HOJQ": {
+      "title_zh": "丰田为何停产自家最畅销车型 | Qualis的故事 | 商业案例研究",
+      "blurb_zh": "以2D动画商业案例讲述丰田Qualis在印度热销之际却被停产的真实原因。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 475,
+        "completion_tokens": 48,
+        "total_tokens": 523,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 347
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 475,
+        "completion_tokens": 48,
+        "total_tokens": 523,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 347
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:10Z",
+      "source_basis": "title+description"
+    },
+    "Gq8hhxHWFSs": {
+      "title_zh": "Nastya和Evelyn的终极学校挑战",
+      "blurb_zh": "Nastya和朋友们参加一场激动人心的学校比赛。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 227,
+        "completion_tokens": 35,
+        "total_tokens": 262,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 227
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 227,
+        "completion_tokens": 35,
+        "total_tokens": 262,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 227
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:11Z",
+      "source_basis": "title+description"
+    },
+    "ZczVxhp0Fo0": {
+      "title_zh": "我挑战了人类辣度极限（1200万+史高维尔）",
+      "blurb_zh": "用全球最辣的辣椒，包括龙息椒，把经典快餐改造成超辣版本。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 528,
+        "completion_tokens": 48,
+        "total_tokens": 576,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 400
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 528,
+        "completion_tokens": 48,
+        "total_tokens": 576,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 400
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:13Z",
+      "source_basis": "title+description"
+    },
+    "6zDQVeYTfz0": {
+      "title_zh": "印度人与排灯节 | The Paayal Jain",
+      "blurb_zh": "视频展现排灯节期间购物、装饰、走亲访友、吃甜食和家庭庆祝等场景。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 456,
+        "completion_tokens": 47,
+        "total_tokens": 503,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 328
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 456,
+        "completion_tokens": 47,
+        "total_tokens": 503,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 328
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:14Z",
+      "source_basis": "title+description"
+    },
+    "nQv0nA23x8U": {
+      "title_zh": "我的双胞胎是邪恶的！",
+      "blurb_zh": "Zhong失散的双胞胎前来搜寻他，Zhong与朋友伪装躲藏并建造秘密藏身处。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 503,
+        "completion_tokens": 42,
+        "total_tokens": 545,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 375
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 503,
+        "completion_tokens": 42,
+        "total_tokens": 545,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 375
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:15Z",
+      "source_basis": "title+description"
+    },
+    "cDuXrdhffAE": {
+      "title_zh": "Nastya的圣诞学校挑战",
+      "blurb_zh": "Nastya参与圣诞主题的学校挑战。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 258,
+        "completion_tokens": 29,
+        "total_tokens": 287,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 258
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 258,
+        "completion_tokens": 29,
+        "total_tokens": 287,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 258
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:16Z",
+      "source_basis": "title+description"
+    },
+    "BPX1UDsbUbU": {
+      "title_zh": "秋季腌腊季：肉灌鸭脚与腊鸡翅【滇西小哥】",
+      "blurb_zh": "滇西小哥分享秋季腌腊：肉灌鸭脚做成“鸭板肠”，鸡翅按酱油腊肉法腌制风干。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 499,
+        "completion_tokens": 59,
+        "total_tokens": 558,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 371
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 499,
+        "completion_tokens": 59,
+        "total_tokens": 558,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 371
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:17Z",
+      "source_basis": "title+description"
+    },
+    "6Z2uRaFHmBQ": {
+      "title_zh": "夫妇看到自家房屋40年来首次翻修后落泪",
+      "blurb_zh": "一对夫妇看到自家房屋在40年后首次被翻修完成时感动落泪。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 453,
+        "completion_tokens": 42,
+        "total_tokens": 495,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 325
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 453,
+        "completion_tokens": 42,
+        "total_tokens": 495,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 325
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:19Z",
+      "source_basis": "title+description"
+    },
+    "LReayMI41HI": {
+      "title_zh": "迈克和克里斯的巨型吸尘器魔法故事",
+      "blurb_zh": "克里斯和迈克与巨型吸尘器展开趣味冒险，还有魔法表演。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 229,
+        "completion_tokens": 40,
+        "total_tokens": 269,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 229
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 229,
+        "completion_tokens": 40,
+        "total_tokens": 269,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 229
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:20Z",
+      "source_basis": "title+description"
+    },
+    "YNV5Ly6k-PY": {
+      "title_zh": "01 DIY草莓果酱罐｜拼豆手工",
+      "blurb_zh": "用拼豆制作一个小草莓果酱罐，展示从摆豆到完成的全过程。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 41,
+        "total_tokens": 258,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 217
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 41,
+        "total_tokens": 258,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 217
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:20Z",
+      "source_basis": "title+description"
+    },
+    "p8W8jx2Yris": {
+      "title_zh": "古克什 vs 辛达罗夫 | 第9局 | 2026年Salesforce国际棋联世界冠军赛",
+      "blurb_zh": "2026年国际棋联世界冠军赛第9局，卫冕冠军古克什对阵挑战者辛达罗夫。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 512,
+        "completion_tokens": 66,
+        "total_tokens": 578,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 384
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 512,
+        "completion_tokens": 66,
+        "total_tokens": 578,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 384
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:21Z",
+      "source_basis": "title+description"
+    },
+    "gjYIRCpRBmw": {
+      "title_zh": "日本准备与中国开战的真正原因",
+      "blurb_zh": "分析人士姜学勤称中国多数人认为中日将走向冲突而非攻台，并列举地理、台湾与联盟等因",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 399,
+        "completion_tokens": 46,
+        "total_tokens": 445,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 271
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 399,
+        "completion_tokens": 46,
+        "total_tokens": 445,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 271
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:22Z",
+      "source_basis": "title+description"
+    },
+    "oVPx2bM3gZ4": {
+      "title_zh": "给我最好的朋友送上她梦想的生日礼物！",
+      "blurb_zh": "我为好友Salish准备了一份秘密生日礼物，记录揭晓时刻和她的反应。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 244,
+        "completion_tokens": 40,
+        "total_tokens": 284,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 244
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 244,
+        "completion_tokens": 40,
+        "total_tokens": 284,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 244
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:24Z",
+      "source_basis": "title+description"
+    },
+    "tZRDzUURDzs": {
+      "title_zh": "14岁少女将ABBA《The Winner Takes It All》改编为抒情曲 | 英国儿童好声音",
+      "blurb_zh": "14岁北爱尔兰选手Niamh Noade在盲选弹竖琴演唱ABBA歌曲，三位导师转",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 321,
+        "completion_tokens": 66,
+        "total_tokens": 387,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 193
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 321,
+        "completion_tokens": 66,
+        "total_tokens": 387,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 193
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:25Z",
+      "source_basis": "title+description"
+    },
+    "OkbcDIqppKE": {
+      "title_zh": "GTA 6：达到“不可救药”犯罪档案后究竟会发生什么？永久犯罪档案系统解析",
+      "blurb_zh": "解析GTA6犯罪档案系统的等级、达成方式及“不可救药”永久档案的影响。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 347,
+        "completion_tokens": 56,
+        "total_tokens": 403,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 219
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 347,
+        "completion_tokens": 56,
+        "total_tokens": 403,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 219
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:26Z",
+      "source_basis": "title+description"
+    },
+    "Aa48poBp598": {
+      "title_zh": "观看《复仇者联盟：毁灭日》前你需要了解的一切——多元宇宙传奇回顾！",
+      "blurb_zh": "ScreenCrush回顾整个多元宇宙传奇，梳理观看《复仇者联盟：毁灭日》前需要",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 481,
+        "completion_tokens": 55,
+        "total_tokens": 536,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 353
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 481,
+        "completion_tokens": 55,
+        "total_tokens": 536,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 353
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:28Z",
+      "source_basis": "title+description"
+    },
+    "ZZ4ZgM25j1g": {
+      "title_zh": "2026卡塔尔大奖赛FP2集锦",
+      "blurb_zh": "2026卡塔尔大奖赛第二节练习赛在卢赛尔灯光下进行，多辆赛车冲入砂石区，短暂红旗",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 302,
+        "completion_tokens": 55,
+        "total_tokens": 357,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 174
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 302,
+        "completion_tokens": 55,
+        "total_tokens": 357,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 174
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:29Z",
+      "source_basis": "title+description"
+    },
+    "481aTyNjJwM": {
+      "title_zh": "裁员、补偿金与未来：在中国科技行业18年后",
+      "blurb_zh": "44岁被裁，讲述失业当天、补偿金与回杭州陪家人的决定，以及未来何去何从。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 337,
+        "completion_tokens": 49,
+        "total_tokens": 386,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 209
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 337,
+        "completion_tokens": 49,
+        "total_tokens": 386,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 209
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:29Z",
+      "source_basis": "title+description"
+    },
+    "r8PAPy7bLaQ": {
+      "title_zh": "Vlad和Niki的朋友们制作健康冰淇淋",
+      "blurb_zh": "Mike和Alice开冰淇淋店，孩子们学习健康饮食的重要性。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 226,
+        "completion_tokens": 35,
+        "total_tokens": 261,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 226
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 226,
+        "completion_tokens": 35,
+        "total_tokens": 261,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 226
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:30Z",
+      "source_basis": "title+description"
+    },
+    "XfnAsRmBMqE": {
+      "title_zh": "Purab Mubarak 2026 | Kailash Kher、Master Saleem 与 Jyoti Nooran | Guru Nanak Gurpurab 歌曲",
+      "blurb_zh": "Kailash Kher、Master Saleem、Jyoti Nooran等",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 573,
+        "completion_tokens": 80,
+        "total_tokens": 653,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 445
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 573,
+        "completion_tokens": 80,
+        "total_tokens": 653,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 445
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:32Z",
+      "source_basis": "title+description"
+    },
+    "mcS7K2K9Lpc": {
+      "title_zh": "GTA 6 充满奇怪的秘密 | SlayyPop",
+      "blurb_zh": "我们试玩了GTA 6，发现了Rockstar Games留下的隐藏惊喜。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 254,
+        "completion_tokens": 41,
+        "total_tokens": 295,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 254
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 254,
+        "completion_tokens": 41,
+        "total_tokens": 295,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 254
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:33Z",
+      "source_basis": "title+description"
+    },
+    "-C3M40BabU8": {
+      "title_zh": "我放弃医学并搬家的Vlog",
+      "blurb_zh": "一位英国医生记录自己放弃医学并搬家的Vlog。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 348,
+        "completion_tokens": 33,
+        "total_tokens": 381,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 220
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 348,
+        "completion_tokens": 33,
+        "total_tokens": 381,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 220
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:34Z",
+      "source_basis": "title+description"
+    },
+    "t8QMw5quq8k": {
+      "title_zh": "李承鹏：习近平能不能永久连任",
+      "blurb_zh": "根据标题整理，未使用其他来源。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "fallback",
+      "llm_model": "title-only",
+      "llm_usage": {},
+      "deepseek_usage": {},
+      "youtube_comment_units": 0,
+      "source_basis": "title-only",
+      "updated_at": "2026-12-04T23:33:35Z"
+    },
+    "59bUIkQlHyI": {
+      "title_zh": "我在现实中收集了《我的世界》的每一个方块！",
+      "blurb_zh": "在澳大利亚巴拉瑞特的疏芬山，Firelight或EYstreem尝试在现实中收集",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 406,
+        "completion_tokens": 50,
+        "total_tokens": 456,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 278
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 406,
+        "completion_tokens": 50,
+        "total_tokens": 456,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 278
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:36Z",
+      "source_basis": "title+description"
+    },
+    "qRguerrkY_g": {
+      "title_zh": "第一手画面！中国首架电动飞机试飞，由商飞与宁德时代联合打造",
+      "blurb_zh": "中国首款国产10吨级电动商用飞机CE-25A在山东滨州完成首次有人驾驶试飞。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 507,
+        "completion_tokens": 57,
+        "total_tokens": 564,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 379
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 507,
+        "completion_tokens": 57,
+        "total_tokens": 564,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 379
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:37Z",
+      "source_basis": "title+description"
+    },
+    "JySdyNk2Bjo": {
+      "title_zh": "别再浪费食物！8个省钱冷冻新技巧",
+      "blurb_zh": "介绍8个冷冻与食物储存技巧，帮助避免食物变质浪费，从而节省开支。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 434,
+        "completion_tokens": 41,
+        "total_tokens": 475,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 306
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 434,
+        "completion_tokens": 41,
+        "total_tokens": 475,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 306
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:39Z",
+      "source_basis": "title+description"
+    },
+    "osQoXRSdJzY": {
+      "title_zh": "穿越美国：从汽车城到破产，底特律如何重建？",
+      "blurb_zh": "CGTN记者走访底特律，与历史学家、汽车工人、摩城音乐人和居民探讨这座城市的兴衰",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 385,
+        "completion_tokens": 56,
+        "total_tokens": 441,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 257
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 385,
+        "completion_tokens": 56,
+        "total_tokens": 441,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 257
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:40Z",
+      "source_basis": "title+description"
+    },
+    "TSEq4qeFHHA": {
+      "title_zh": "黄仁勋：中共美女间谍疑云？｜英伟达｜黄乐Alice Huang｜特朗普｜FBI｜卢比奥｜B200显卡｜王局拍案20261109",
+      "blurb_zh": "王局拍案梳理黄仁勋承认与黄乐婚外情、英伟达独立调查及黄乐被指中国间谍的相关疑云。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 818,
+        "completion_tokens": 84,
+        "total_tokens": 902,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 690
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 818,
+        "completion_tokens": 84,
+        "total_tokens": 902,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 690
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:41Z",
+      "source_basis": "title+description"
+    },
+    "iNmKAhBRhQA": {
+      "title_zh": "政协委员周春卫发表反共宣言，是为了政治庇护吗？｜江海汇｜安志斌｜非法集资｜红通｜郑存柱｜王局拍案20261130",
+      "blurb_zh": "王局拍案节目讨论政协委员周春卫发表反共宣言是否与寻求政治庇护有关。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 588,
+        "completion_tokens": 73,
+        "total_tokens": 661,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 460
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 588,
+        "completion_tokens": 73,
+        "total_tokens": 661,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 460
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:42Z",
+      "source_basis": "title+description"
+    },
+    "tcX4Icr5xXo": {
+      "title_zh": "漫威蜘蛛侠系列开箱：热门蜘蛛侠动作玩偶与电动玩具枪",
+      "blurb_zh": "漫威蜘蛛侠系列玩具开箱，展示蜘蛛侠动作玩偶和电动玩具枪等。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 51,
+        "total_tokens": 425,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 246
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 51,
+        "total_tokens": 425,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 246
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:43Z",
+      "source_basis": "title+description"
+    },
+    "jOV6C40aq7w": {
+      "title_zh": "【最佳】2026 医生Tenny！合集 | 嘘嘘歌、地板是岩浆等更多！| Hey Tenny！",
+      "blurb_zh": "医生Tenny帮鲨鱼宝宝一家处理伤口，让他们感觉好起来。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 577,
+        "completion_tokens": 56,
+        "total_tokens": 633,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 449
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 577,
+        "completion_tokens": 56,
+        "total_tokens": 633,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 449
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:44Z",
+      "source_basis": "title+description"
+    },
+    "z9hMI9m08CU": {
+      "title_zh": "黄仁勋的出轨：中美AI暗战",
+      "blurb_zh": "黄仁勋发邮件向员工承认出轨并承担责任，视频探讨此事引发全球关注背后的隐情。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 44,
+        "total_tokens": 333,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 161
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 44,
+        "total_tokens": 333,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 161
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:45Z",
+      "source_basis": "title+description"
+    },
+    "mIKTZK1cuHk": {
+      "title_zh": "薛健：我为什么写公开信劝习近平下台？",
+      "blurb_zh": "民营企业家薛健谈他致习近平公开信的内容、自身经历及对中国未来的设想。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 44,
+        "total_tokens": 604,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 432
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 560,
+        "completion_tokens": 44,
+        "total_tokens": 604,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 432
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:46Z",
+      "source_basis": "title+description"
+    },
+    "_KCCDYNQhSU": {
+      "title_zh": "慌啥子嘛？怨赵本山！",
+      "blurb_zh": "赵本山歌曲《慌啥子嘛》爆火后舆论反转，老梁认为本山挺冤。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 315,
+        "completion_tokens": 46,
+        "total_tokens": 361,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 187
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 315,
+        "completion_tokens": 46,
+        "total_tokens": 361,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 187
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:47Z",
+      "source_basis": "title+description"
+    },
+    "MXMw7g_V_E4": {
+      "title_zh": "GTA 6 中你应该知道的25个隐藏机制",
+      "blurb_zh": "介绍GTA 6中可能被忽略的隐藏机制与游戏细节，展现其开放世界的生动之处。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 459,
+        "completion_tokens": 47,
+        "total_tokens": 506,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 331
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 459,
+        "completion_tokens": 47,
+        "total_tokens": 506,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 331
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:48Z",
+      "source_basis": "title+description"
+    },
+    "X3aq_g78tWg": {
+      "title_zh": "黄仁勋困在网中央｜中美AI的鬼故事讲不下去了",
+      "blurb_zh": "从黄仁勋道歉信谈起，讨论英伟达、中美AI与AI泡沫化等话题。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 357,
+        "completion_tokens": 49,
+        "total_tokens": 406,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 229
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 357,
+        "completion_tokens": 49,
+        "total_tokens": 406,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 229
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:49Z",
+      "source_basis": "title+description"
+    },
+    "5hhlNHRVxB4": {
+      "title_zh": "动作自动补全：从界面到数据库的系统一模型 — Workday 的 Scott Roberts",
+      "blurb_zh": "Workday 的 Scott Roberts 介绍 Sana 如何用 Jev ",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 268,
+        "completion_tokens": 62,
+        "total_tokens": 330,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 140
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 268,
+        "completion_tokens": 62,
+        "total_tokens": 330,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 140
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:51Z",
+      "source_basis": "title+description"
+    },
+    "wyM8cSv85hk": {
+      "title_zh": "为什么机器人正当时",
+      "blurb_zh": "Lauren Tan与Matt Palmer讲述Grok Bot从独立电脑上的常",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 467,
+        "completion_tokens": 47,
+        "total_tokens": 514,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 339
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 467,
+        "completion_tokens": 47,
+        "total_tokens": 514,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 339
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:52Z",
+      "source_basis": "title+description"
+    },
+    "2q3hhDDmgpQ": {
+      "title_zh": "为什么ChatGPT和Claude仍然写不出人类的味道",
+      "blurb_zh": "a16z的Olivia Moore与Pangram联合创始人兼CEO Max S",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 466,
+        "completion_tokens": 48,
+        "total_tokens": 514,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 338
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 466,
+        "completion_tokens": 48,
+        "total_tokens": 514,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 338
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:53Z",
+      "source_basis": "title+description"
+    },
+    "cS8JowFCGBk": {
+      "title_zh": "对抗寒冷",
+      "blurb_zh": "一部由Fable 5.2创作、ElevenLabs配音的视频，引用多篇科学文献探",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 602,
+        "completion_tokens": 40,
+        "total_tokens": 642,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 474
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 602,
+        "completion_tokens": 40,
+        "total_tokens": 642,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 474
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:54Z",
+      "source_basis": "title+description"
+    },
+    "Cb74XSNMMz0": {
+      "title_zh": "southstar | Boiler Room：华沙",
+      "blurb_zh": "Boiler Room在华沙举办的一场硬派浩室与迷幻舞曲之夜，southstar",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 48,
+        "total_tokens": 331,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 155
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 48,
+        "total_tokens": 331,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 155
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:55Z",
+      "source_basis": "title+description"
+    },
+    "he8s9JxRRFo": {
+      "title_zh": "Kotorri | Boiler Room：第比利斯",
+      "blurb_zh": "Boiler Room重返第比利斯INNERGATED，携手多位当地艺人带来te",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 286,
+        "completion_tokens": 44,
+        "total_tokens": 330,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 158
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 286,
+        "completion_tokens": 44,
+        "total_tokens": 330,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 158
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:56Z",
+      "source_basis": "title+description"
+    },
+    "ZlzHXgDY2mU": {
+      "title_zh": "Nick Hakim - 完整演出（KEXP 现场）",
+      "blurb_zh": "Nick Hakim 在 KEXP 演播室现场表演，演唱《The Reason》",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 373,
+        "completion_tokens": 49,
+        "total_tokens": 422,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 245
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 373,
+        "completion_tokens": 49,
+        "total_tokens": 422,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 245
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:57Z",
+      "source_basis": "title+description"
+    },
+    "8Pew9gcL58c": {
+      "title_zh": "致时间尽头的一封信 | 劳·诺亚 | TED",
+      "blurb_zh": "作曲家劳·诺亚以歌曲与短寓言交织的表演，歌颂爱、友谊与自然。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 452,
+        "completion_tokens": 46,
+        "total_tokens": 498,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 324
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 452,
+        "completion_tokens": 46,
+        "total_tokens": 498,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 324
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:33:58Z",
+      "source_basis": "title+description"
+    },
+    "wT7hXcFK4r4": {
+      "title_zh": "当AI接管你的约会生活会发生什么 | Hard Fork",
+      "blurb_zh": "讨论一名纽约男子用AI聊天机器人改进约会资料、规划约会并分析秘密录音的对话。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 463,
+        "completion_tokens": 44,
+        "total_tokens": 507,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 335
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 463,
+        "completion_tokens": 44,
+        "total_tokens": 507,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 335
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:34:00Z",
+      "source_basis": "title+description"
+    },
+    "3z5IxxCZTp8": {
+      "title_zh": "MSx职业对话",
+      "blurb_zh": "本网络研讨会介绍斯坦福商学院职业管理中心为MSx学生提供的职业资源、辅导与项目。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 264,
+        "completion_tokens": 37,
+        "total_tokens": 301,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 136
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 264,
+        "completion_tokens": 37,
+        "total_tokens": 301,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 136
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:34:00Z",
+      "source_basis": "title+description"
+    },
+    "AgwvvCKGzts": {
+      "title_zh": "探索XR之旅 第二部：从任天堂Virtual Boy到AI智能眼镜",
+      "blurb_zh": "Bernard Kress以亲历者视角讲述XR技术演变，涵盖Virtual Bo",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 286,
+        "completion_tokens": 61,
+        "total_tokens": 347,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 158
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 286,
+        "completion_tokens": 61,
+        "total_tokens": 347,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 158
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T23:34:02Z",
+      "source_basis": "title+description"
     }
   },
   "stats": {
-    "processed": 1972,
+    "processed": 2032,
     "with_transcript": 10,
-    "llm_tokens": 846236,
-    "deepseek_tokens": 846236,
+    "llm_tokens": 872888,
+    "deepseek_tokens": 872888,
     "youtube_units": 10,
     "providers": {
-      "deepseek": 49
+      "deepseek": 59
     }
   }
 }
