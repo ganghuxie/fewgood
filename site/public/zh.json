@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T23:28:26Z",
-  "feed": "visible",
+  "generated_at": "2026-12-04T20:53:09Z",
+  "feed": "topics",
   "videos": {
     "d-7o9xYp7eE": {
       "title_zh": "别跟警察说话",
@@ -46940,16 +46940,1290 @@
       "youtube_comment_units": 0,
       "updated_at": "2026-12-03T23:28:26Z",
       "source_basis": "title+description"
+    },
+    "rFjkGBYDIP0": {
+      "title_zh": "我如何用1KB JavaScript做出3D游戏：Skydreams",
+      "blurb_zh": "介绍用1019字节JavaScript制作的3D街机游戏Skydreams，并逐",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 444,
+        "completion_tokens": 51,
+        "total_tokens": 495,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 444
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 444,
+        "completion_tokens": 51,
+        "total_tokens": 495,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 444
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:12Z",
+      "source_basis": "title+description"
+    },
+    "66Vu42qfWV4": {
+      "title_zh": "我在1986年的Mac Plus上装了现代Linux",
+      "blurb_zh": "作者在一台仅4MB内存的1986年Mac Plus上运行带桌面的主线Linux。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 406,
+        "completion_tokens": 43,
+        "total_tokens": 449,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 406
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 406,
+        "completion_tokens": 43,
+        "total_tokens": 449,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 406
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:12Z",
+      "source_basis": "title+description"
+    },
+    "_qpdUNMt2yg": {
+      "title_zh": "替你读懂StarCloud白皮书",
+      "blurb_zh": "本视频解读StarCloud白皮书，内容涉及轨道数据中心。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 504,
+        "completion_tokens": 31,
+        "total_tokens": 535,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 504
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 504,
+        "completion_tokens": 31,
+        "total_tokens": 535,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 504
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:14Z",
+      "source_basis": "title+description"
+    },
+    "9znOFW6Bvg4": {
+      "title_zh": "你所熟悉的 Laravel，用 Rust 重写",
+      "blurb_zh": "介绍用 Rust 实现的 Laravel，保留熟悉的开发体验并编译为单一快速二进",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 42,
+        "total_tokens": 323,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 281
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 42,
+        "total_tokens": 323,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 281
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:15Z",
+      "source_basis": "title+description"
+    },
+    "M1si1y5lvkk": {
+      "title_zh": "没人能强迫我拥有安全网站！！！",
+      "blurb_zh": "作者以自虐视角研究安全漏洞，费心让自己和古老网站用户处境更糟。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 284,
+        "completion_tokens": 40,
+        "total_tokens": 324,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 284
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 284,
+        "completion_tokens": 40,
+        "total_tokens": 324,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 284
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:16Z",
+      "source_basis": "title+description"
+    },
+    "Dk0wmAuejrw": {
+      "title_zh": "我在不到1 MB内做出了自己的GTA",
+      "blurb_zh": "作者用C和raylib制作了一款GTA风格游戏，整个游戏文件不到1 MB。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 509,
+        "completion_tokens": 42,
+        "total_tokens": 551,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 509
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 509,
+        "completion_tokens": 42,
+        "total_tokens": 551,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 509
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:17Z",
+      "source_basis": "title+description"
+    },
+    "Lbnb_HZP9io": {
+      "title_zh": "欧罗巴概念（完整纪录片）",
+      "blurb_zh": "介绍木星卫星欧罗巴的未解之谜，以及前往探测的欧罗巴快船任务。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 43,
+        "total_tokens": 310,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 267
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 267,
+        "completion_tokens": 43,
+        "total_tokens": 310,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 267
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:18Z",
+      "source_basis": "title+description"
+    },
+    "U-RBNbr5TYA": {
+      "title_zh": "Claude 正在探测系外行星？！",
+      "blurb_zh": "探讨 AI 是否开始改变科学领域，并分享关于 Claude 探测系外行星的最新看",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 576,
+        "completion_tokens": 42,
+        "total_tokens": 618,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 576
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 576,
+        "completion_tokens": 42,
+        "total_tokens": 618,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 576
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:19Z",
+      "source_basis": "title+description"
+    },
+    "ZDDf62O26-o": {
+      "title_zh": "我们来帮忙（官方剧情长片）",
+      "blurb_zh": "2007年官方剧情长片，讲述1994年基督城商人Dave Henderson与税",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 404,
+        "completion_tokens": 43,
+        "total_tokens": 447,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 404
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 404,
+        "completion_tokens": 43,
+        "total_tokens": 447,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 404
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:20Z",
+      "source_basis": "title+description"
+    },
+    "xvyYPVkkztQ": {
+      "title_zh": "我完整修复了一台1995年的标志性IBM ThinkPad 701C蝴蝶笔记本电脑",
+      "blurb_zh": "展示完全拆解并重新组装修复一台1995年IBM ThinkPad 701C笔记本",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 480,
+        "completion_tokens": 52,
+        "total_tokens": 532,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 480
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 480,
+        "completion_tokens": 52,
+        "total_tokens": 532,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 480
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:21Z",
+      "source_basis": "title+description"
+    },
+    "tzzg8CVkl2A": {
+      "title_zh": "是什么让天平倾向了 Clojure - Brendan Foote (Clojure/Conj 2026)",
+      "blurb_zh": "演讲者分享团队用 AI 代理将生产级 AI 产品从 TypeScript 和 P",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 73,
+        "total_tokens": 519,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 446
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 73,
+        "total_tokens": 519,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 446
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:23Z",
+      "source_basis": "title+description"
+    },
+    "M6ZHDJeG-dI": {
+      "title_zh": "在自由中计算：GNU Emacs",
+      "blurb_zh": "全面介绍Emacs的实用性及其对自由软件理念的支持。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 34,
+        "total_tokens": 315,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 281
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 281,
+        "completion_tokens": 34,
+        "total_tokens": 315,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 281
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:24Z",
+      "source_basis": "title+description"
+    },
+    "MyuEwb9fCp0": {
+      "title_zh": "IWP9 2025 - 第二天",
+      "blurb_zh": "这是 IWP9 2025 活动第二天的视频。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 162,
+        "completion_tokens": 34,
+        "total_tokens": 196,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 162
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 162,
+        "completion_tokens": 34,
+        "total_tokens": 196,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 162
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:25Z",
+      "source_basis": "title-only"
+    },
+    "P2fJerxKeZ8": {
+      "title_zh": "微软 Windows 的崛起 第三部分：Windows 3.0",
+      "blurb_zh": "回顾 Windows 3.0 的开发历程、发布准备、上市反响及其对微软的影响。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 537,
+        "completion_tokens": 46,
+        "total_tokens": 583,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 409
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 537,
+        "completion_tokens": 46,
+        "total_tokens": 583,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 409
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:26Z",
+      "source_basis": "title+description"
+    },
+    "21j_OCNLuYg": {
+      "title_zh": "生活很简单，为什么我们把它弄得那么难？| Jon Jandai | TEDxDoiSuthep",
+      "blurb_zh": "泰国农民Jon Jandai分享他创办自给自足农场、推广可持续生活与自然建筑的经",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 430,
+        "completion_tokens": 58,
+        "total_tokens": 488,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 302
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 430,
+        "completion_tokens": 58,
+        "total_tokens": 488,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 302
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:27Z",
+      "source_basis": "title+description"
+    },
+    "OEtYb0B2fYE": {
+      "title_zh": "clifr：Linux 时间旅行系统 TUI",
+      "blurb_zh": "clifr 是 Linux 系统的“黑匣子”飞行记录器，可回溯任意时刻的系统状态",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 47,
+        "total_tokens": 589,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 414
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 47,
+        "total_tokens": 589,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 414
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:28Z",
+      "source_basis": "title+description"
+    },
+    "hJ1-BgIanB4": {
+      "title_zh": "政府最大的失败——每天200万美元，持续一万年",
+      "blurb_zh": "探讨创纪录的厄尔尼诺现象是否威胁加州圣奥诺弗雷核电站的核废料储存。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 458,
+        "completion_tokens": 47,
+        "total_tokens": 505,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 330
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 458,
+        "completion_tokens": 47,
+        "total_tokens": 505,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 330
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:30Z",
+      "source_basis": "title+description"
+    },
+    "2hgjgycOU_0": {
+      "title_zh": "走进打造可重复使用火箭的初创公司",
+      "blurb_zh": "YC的Aaron Epstein与Stoke Space联合创始人对话，探讨他们",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 419,
+        "completion_tokens": 44,
+        "total_tokens": 463,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 291
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 419,
+        "completion_tokens": 44,
+        "total_tokens": 463,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 291
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:30Z",
+      "source_basis": "title+description"
+    },
+    "BE73kGp6Uok": {
+      "title_zh": "雷神之锤模组：滑行",
+      "blurb_zh": "介绍一个让玩家在无摩擦悬浮板上竞速穿越多关卡的模组。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 39,
+        "total_tokens": 227,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 188
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 39,
+        "total_tokens": 227,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 188
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:32Z",
+      "source_basis": "title+description"
+    },
+    "oHVWdP_qSEE": {
+      "title_zh": "马斯克起诉了他的前特斯拉Optimus负责人，他继续打造机器人手 | Jay Li（YC W25）",
+      "blurb_zh": "Proception创始人Jay Li谈机器人手为何难做、遥操作训练为何是死路，",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 445,
+        "completion_tokens": 64,
+        "total_tokens": 509,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 317
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 445,
+        "completion_tokens": 64,
+        "total_tokens": 509,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 317
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:33Z",
+      "source_basis": "title+description"
+    },
+    "J9WpNdQYYoo": {
+      "title_zh": "麻省理工物理学家揭露Anthropic的全面主导计划",
+      "blurb_zh": "物理学家马克斯·泰格马克谈Anthropic估值飙升之际AI开发为何需要放缓，以",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 234,
+        "completion_tokens": 54,
+        "total_tokens": 288,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 234
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 234,
+        "completion_tokens": 54,
+        "total_tokens": 288,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 234
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:34Z",
+      "source_basis": "title+description"
+    },
+    "2176dnVR02E": {
+      "title_zh": "“你要么站在亿万富翁一边，要么站在人民一边”——专访吉尔·杜兰 | DW新闻",
+      "blurb_zh": "美国作家吉尔·杜兰警告硅谷亿万富翁可买下美国选举双方，并批评两党未对抗科技巨头的",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 490,
+        "completion_tokens": 62,
+        "total_tokens": 552,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 362
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 490,
+        "completion_tokens": 62,
+        "total_tokens": 552,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 362
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:35Z",
+      "source_basis": "title+description"
+    },
+    "6UtaGcy2Q2U": {
+      "title_zh": "不可避免的反垄断审判与市场勾结委员会听证会的证据",
+      "blurb_zh": "该视频汇集AI与芯片高管近期言论，供立法者准备听证会参考。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 457,
+        "completion_tokens": 41,
+        "total_tokens": 498,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 329
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 457,
+        "completion_tokens": 41,
+        "total_tokens": 498,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 329
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:37Z",
+      "source_basis": "title+description"
+    },
+    "hISbyatih44": {
+      "title_zh": "PiDP10 - Computerphile",
+      "blurb_zh": "介绍PDP10计算机，一款60年代末的大型机器，价格高昂却带来类似8位家用游戏机",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 271,
+        "completion_tokens": 45,
+        "total_tokens": 316,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 143
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 271,
+        "completion_tokens": 45,
+        "total_tokens": 316,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 143
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:38Z",
+      "source_basis": "title+description"
+    },
+    "R_g4nT4a28U": {
+      "title_zh": "革命性空调！",
+      "blurb_zh": "介绍基于干燥剂的空调设计原理，这种DIY空调造价低、运行成本不到传统压缩机空调的",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 298,
+        "completion_tokens": 38,
+        "total_tokens": 336,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 170
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 298,
+        "completion_tokens": 38,
+        "total_tokens": 336,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 170
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:40Z",
+      "source_basis": "title+description"
+    },
+    "8VbwWVvw-zI": {
+      "title_zh": "《动物森友会》村民如何“读”你的信",
+      "blurb_zh": "探讨《动物森友会》中村民如何读取玩家信件，以及什么样的信能获得最高评分。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 409,
+        "completion_tokens": 47,
+        "total_tokens": 456,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 281
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 409,
+        "completion_tokens": 47,
+        "total_tokens": 456,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 281
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:41Z",
+      "source_basis": "title+description"
+    },
+    "dqKFS1p1ivo": {
+      "title_zh": "电话铃声是如何工作的？",
+      "blurb_zh": "介绍电话铃声与音调系列视频的第一部分，讲述铃声的悠久历史，为第二部分演示振铃机如",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 199,
+        "completion_tokens": 45,
+        "total_tokens": 244,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 199
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 199,
+        "completion_tokens": 45,
+        "total_tokens": 244,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 199
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:42Z",
+      "source_basis": "title+description"
+    },
+    "Hzz_d9Y44ZE": {
+      "title_zh": "一些DVD再版以奇怪的方式被廉价化（甚至可能不合法！）",
+      "blurb_zh": "讲述作者亲身发现的DVD再版问题，以及从观众处得知的另一件事。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 195,
+        "completion_tokens": 46,
+        "total_tokens": 241,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 195
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 195,
+        "completion_tokens": 46,
+        "total_tokens": 241,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 195
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:44Z",
+      "source_basis": "title+description"
+    },
+    "N1TEjTeQeg0": {
+      "title_zh": "杰弗里·辛顿教授——“数字智能会取代生物智能吗？”罗曼斯讲座",
+      "blurb_zh": "辛顿在牛津罗曼斯讲座探讨数字智能是否会取代生物智能，以及AI的风险与管控。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 402,
+        "completion_tokens": 53,
+        "total_tokens": 455,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 274
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 402,
+        "completion_tokens": 53,
+        "total_tokens": 455,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 274
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:45Z",
+      "source_basis": "title+description"
+    },
+    "C1m-Uy4nuQA": {
+      "title_zh": "Mathieu Ropert：C++ 包管理的现状",
+      "blurb_zh": "回顾2019年C++包管理现状，重点介绍Conan和VCPKG，并讨论尚存挑战与",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 331,
+        "completion_tokens": 53,
+        "total_tokens": 384,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 203
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 331,
+        "completion_tokens": 53,
+        "total_tokens": 384,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 203
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:46Z",
+      "source_basis": "title+description"
+    },
+    "lBx86QE4k3s": {
+      "title_zh": "我一生的挚爱（以及为何我必须与你分享）| 安·帕切特 | TED",
+      "blurb_zh": "小说家安·帕切特讲述从机场偶遇到写作与开书店的经历，主张阅读是一种构建共情的公民",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 463,
+        "completion_tokens": 59,
+        "total_tokens": 522,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 335
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 463,
+        "completion_tokens": 59,
+        "total_tokens": 522,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 335
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:47Z",
+      "source_basis": "title+description"
+    },
+    "Qp0rCU49lMs": {
+      "title_zh": "迈克尔·莱文：外星智能与生物生命的隐藏现实 | 莱克斯·弗里德曼播客 #486",
+      "blurb_zh": "莱克斯·弗里德曼与生物学家迈克尔·莱文探讨生物系统复杂模式形成的研究。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 513,
+        "completion_tokens": 57,
+        "total_tokens": 570,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 385
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 513,
+        "completion_tokens": 57,
+        "total_tokens": 570,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 385
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:49Z",
+      "source_basis": "title+description"
+    },
+    "ye8MOfxD5nU": {
+      "title_zh": "乔·罗根体验 #2234 - 马克·安德森",
+      "blurb_zh": "乔·罗根与企业家、投资人马克·安德森对话，他是Mosaic浏览器共同创造者及a1",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 303,
+        "completion_tokens": 54,
+        "total_tokens": 357,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 175
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 303,
+        "completion_tokens": 54,
+        "total_tokens": 357,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 175
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:50Z",
+      "source_basis": "title+description"
+    },
+    "oU5sV1ljTzs": {
+      "title_zh": "Redvers Davies - 我的小Claude：代码生成并非魔法",
+      "blurb_zh": "探讨AI代码生成器在公开语料极少的语言上的表现，以及如何教Claude编写Pon",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 449,
+        "completion_tokens": 51,
+        "total_tokens": 500,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 321
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 449,
+        "completion_tokens": 51,
+        "total_tokens": 500,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 321
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:51Z",
+      "source_basis": "title+description"
+    },
+    "6ihrGNGesfI": {
+      "title_zh": "律师、护照、锁匠、枪（关于风险与准备的演讲）",
+      "blurb_zh": "一场关于风险与准备的演讲，讲述如何在最坏威胁来临前提前建立防御。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 428,
+        "completion_tokens": 45,
+        "total_tokens": 473,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 300
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 428,
+        "completion_tokens": 45,
+        "total_tokens": 473,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 300
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:52Z",
+      "source_basis": "title+description"
+    },
+    "RUhdmIFpb-w": {
+      "title_zh": "藏身美国公司内部的朝鲜特工｜WSJ纪录片",
+      "blurb_zh": "WSJ纪录片追踪一个朝鲜特工小组，揭示其如何用盗用身份和AI工具进入美国公司远程",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 419,
+        "completion_tokens": 50,
+        "total_tokens": 469,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 291
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 419,
+        "completion_tokens": 50,
+        "total_tokens": 469,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 291
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:53Z",
+      "source_basis": "title+description"
+    },
+    "PDCKNDitH38": {
+      "title_zh": "VCF East XI - Kenbak 1 技术支持",
+      "blurb_zh": "Kenbak 发明者 John Blankenbaker 为其同名电脑提供技术支",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 179,
+        "completion_tokens": 39,
+        "total_tokens": 218,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 179
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 179,
+        "completion_tokens": 39,
+        "total_tokens": 218,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 179
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:55Z",
+      "source_basis": "title+description"
+    },
+    "PJnJ8mK3Q3g": {
+      "title_zh": "塑料回收其实是一场骗局 | Climate Town",
+      "blurb_zh": "Climate Town 探讨塑料回收问题，并推荐相关纪录片和立法参与途径。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 475,
+        "completion_tokens": 38,
+        "total_tokens": 513,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 347
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 475,
+        "completion_tokens": 38,
+        "total_tokens": 513,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 347
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:56Z",
+      "source_basis": "title+description"
+    },
+    "huAwz_BR8WM": {
+      "title_zh": "德米斯·哈萨比斯谈AI的下一步",
+      "blurb_zh": "德米斯·哈萨比斯讨论AI在健康扫描、科研协作与药物发现等方面的下一步发展。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 479,
+        "completion_tokens": 47,
+        "total_tokens": 526,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 351
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 479,
+        "completion_tokens": 47,
+        "total_tokens": 526,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 351
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:57Z",
+      "source_basis": "title+description"
+    },
+    "dBQAo6pEweE": {
+      "title_zh": "我是谁？——你始终是的那个神秘存在",
+      "blurb_zh": "一部短篇虚构故事：男子在2100年代中期经历身体与心智的持续巨变，不断接受仿生增",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 407,
+        "completion_tokens": 59,
+        "total_tokens": 466,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 279
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 407,
+        "completion_tokens": 59,
+        "total_tokens": 466,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 279
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:58Z",
+      "source_basis": "title+description"
+    },
+    "jZ38C-M3tyk": {
+      "title_zh": "让老爷车现代化",
+      "blurb_zh": "视频展示老爷车现代化改造，并包含CNC加工与钣金服务推广信息。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 36,
+        "total_tokens": 298,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 134
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 36,
+        "total_tokens": 298,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 134
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:52:59Z",
+      "source_basis": "title+description"
+    },
+    "kXMGtFHSnDQ": {
+      "title_zh": "黎曼猜想被证明了。这对数学和我们意味着什么？",
+      "blurb_zh": "节目讨论AI用Lean语言证明黎曼猜想，以及这一数学难题为何重要。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 419,
+        "completion_tokens": 42,
+        "total_tokens": 461,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 291
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 419,
+        "completion_tokens": 42,
+        "total_tokens": 461,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 291
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:01Z",
+      "source_basis": "title+description"
+    },
+    "hEUO6pjwFOo": {
+      "title_zh": "智能与愚蠢：正交性论点",
+      "blurb_zh": "探讨正交性论点，讨论高智能主体是否可能拥有愚蠢的目标。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 563,
+        "completion_tokens": 34,
+        "total_tokens": 597,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 435
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 563,
+        "completion_tokens": 34,
+        "total_tokens": 597,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 435
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:02Z",
+      "source_basis": "title+description"
+    },
+    "MzRCDLre1b4": {
+      "title_zh": "浅谈光量子力学（与minutephysics合作）",
+      "blurb_zh": "以偏振光为例，讲解量子力学中叠加与量子态的数学，及其与经典电磁波的关联。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 457,
+        "completion_tokens": 47,
+        "total_tokens": 504,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 329
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 457,
+        "completion_tokens": 47,
+        "total_tokens": 504,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 329
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:03Z",
+      "source_basis": "title+description"
+    },
+    "T7otq1M6b-s": {
+      "title_zh": "任天堂与明尼苏达州彩票",
+      "blurb_zh": "回顾任天堂为明尼苏达州彩票开发彩票应用的历史，并修复其原以为失传的软件。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 301,
+        "completion_tokens": 46,
+        "total_tokens": 347,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 173
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 301,
+        "completion_tokens": 46,
+        "total_tokens": 347,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 173
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:04Z",
+      "source_basis": "title+description"
+    },
+    "iby5UisN_js": {
+      "title_zh": "关于大气河我们所知道的一切——以及为何令人担忧",
+      "blurb_zh": "介绍大气河的全球分布、首张全球路径图及其在西班牙、阿联酋和南极等地的影响。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 448,
+        "completion_tokens": 46,
+        "total_tokens": 494,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 320
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 448,
+        "completion_tokens": 46,
+        "total_tokens": 494,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 320
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:05Z",
+      "source_basis": "title+description"
+    },
+    "37wFVVVZlVU": {
+      "title_zh": "与Tony Hoare爵士、Joe Armstrong和Carl Hewitt的并发话题小组讨论",
+      "blurb_zh": "Francesco Cesarini主持，三位专家回顾并发与actor模型数十年",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 329,
+        "completion_tokens": 50,
+        "total_tokens": 379,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 201
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 329,
+        "completion_tokens": 50,
+        "total_tokens": 379,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 201
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:06Z",
+      "source_basis": "title+description"
+    },
+    "uvHhrPY8bwY": {
+      "title_zh": "看透 Nanite——虚幻引擎 5 如何绘制数十亿个三角形",
+      "blurb_zh": "逐步拆解虚幻引擎 5 的 Nanite，讲解它如何实时绘制数十亿个三角形。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 503,
+        "completion_tokens": 50,
+        "total_tokens": 553,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 375
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 503,
+        "completion_tokens": 50,
+        "total_tokens": 553,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 375
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:08Z",
+      "source_basis": "title+description"
+    },
+    "ccx8Z1Ieols": {
+      "title_zh": "Anthropic的“重磅炸弹”炸翻了AI炒作机器",
+      "blurb_zh": "视频梳理Anthropic研究引发的恐慌与真实结论，探讨AI进展为何总被包装成危",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 464,
+        "completion_tokens": 47,
+        "total_tokens": 511,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 336
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 464,
+        "completion_tokens": 47,
+        "total_tokens": 511,
+        "prompt_cache_hit_tokens": 128,
+        "prompt_cache_miss_tokens": 336
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-04T20:53:09Z",
+      "source_basis": "title+description"
     }
   },
   "stats": {
-    "processed": 1923,
+    "processed": 1972,
     "with_transcript": 10,
-    "llm_tokens": 824730,
-    "deepseek_tokens": 824730,
+    "llm_tokens": 846236,
+    "deepseek_tokens": 846236,
     "youtube_units": 10,
     "providers": {
-      "deepseek": 60
+      "deepseek": 49
     }
   }
 }

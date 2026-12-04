@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-11T23:57:47Z",
+  "generated_at": "2026-12-04T20:52:10Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 698,
+  "count": 749,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -26192,6 +26192,1507 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/zwi5b5xSsKA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "FMJrEzK1wz4",
+      "title": "\"No-one was close to solving The Riemann Hypothesis\" - Numberphile",
+      "channel": "Numberphile",
+      "channel_id": "UCoxcjq-8xIDTYp3uz647V5A",
+      "published_at": "2026-11-27T22:56:59Z",
+      "duration_seconds": 1126,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2242982,
+      "like_count": 23958,
+      "recommenders": 6,
+      "months": 2,
+      "span_days": 3.4866782407407406,
+      "first": 1795852573,
+      "last": 1796153822,
+      "quotes": [
+        {
+          "author": "arjie",
+          "text": "James Maynard talks about the RH proof having more elegant techniques and so on in the latest Numberphile: https://youtu.be/FMJrEzK1wz4?t=312 I tried to set it to 5:12 when the relevant part is, but if I failed then go scrub to that point. It’s about the Weil conjecture and Deligne proofs if you want to find it in the transcript. Doubtless belief here is ent",
+          "url": "https://news.ycombinator.com/item?id=50675635"
+        },
+        {
+          "author": "magoghm",
+          "text": "\"No-one was close to solving The Riemann Hypothesis\" [video]",
+          "url": "https://news.ycombinator.com/item?id=50676703"
+        },
+        {
+          "author": "Betelbuddy",
+          "text": "\"No-one was close to solving The Riemann Hypothesis\"",
+          "url": "https://news.ycombinator.com/item?id=50693457"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/FMJrEzK1wz4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "rFjkGBYDIP0",
+      "title": "How I Made a 3D Game in 1KB of JavaScript: Skydreams",
+      "channel": "Frank Force Games",
+      "channel_id": "UCDF1Zwdw-i8DriSQFBOKwuA",
+      "published_at": "2026-11-27T16:00:14Z",
+      "duration_seconds": 1048,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 136266,
+      "like_count": 2851,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 2.340914351851852,
+      "first": 1795865520,
+      "last": 1796067775,
+      "quotes": [
+        {
+          "author": "lifthrasiir",
+          "text": "Frank Force – How I Made a 3D Game in 1KB of JavaScript: Skydreams [video]",
+          "url": "https://news.ycombinator.com/item?id=50676630"
+        },
+        {
+          "author": "sandebert",
+          "text": "How I Made a 3D Game in 1KB of JavaScript: Skydreams [video]",
+          "url": "https://news.ycombinator.com/item?id=50692200"
+        },
+        {
+          "author": "KilledByAPixel",
+          "text": "How I made a 3D game in 1KB of JavaScript [video]",
+          "url": "https://news.ycombinator.com/item?id=50705054"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/rFjkGBYDIP0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "66Vu42qfWV4",
+      "title": "I Put Modern Linux on a 1986 Mac Plus",
+      "channel": "Action Retro",
+      "channel_id": "UCoL8olX-259lS1N6QPyP4IQ",
+      "published_at": "2026-11-30T21:59:23Z",
+      "duration_seconds": 895,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 90689,
+      "like_count": 4611,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 1.406550925925926,
+      "first": 1796099605,
+      "last": 1796221131,
+      "quotes": [
+        {
+          "author": "geerlingguy",
+          "text": "Modern Linux on a 1986 Mac Plus",
+          "url": "https://news.ycombinator.com/item?id=50710811"
+        },
+        {
+          "author": "TMWNN",
+          "text": "This is not the typical \"Linux on a super-old computer!\" project that turns out to be connecting via serial port or telnet and running command-line applications. This is Linux, running a 7.x kernel with graphical desktop and Ethernet, on a Mac Plus with no MMU. Action Retro using Claude is the creator, based on an existing project for 68K boards. < https://w",
+          "url": "https://news.ycombinator.com/item?id=50711313"
+        },
+        {
+          "author": "fortran77",
+          "text": "Video: https://www.youtube.com/watch?v=66Vu42qfWV4",
+          "url": "https://news.ycombinator.com/item?id=50729329"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/66Vu42qfWV4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "_qpdUNMt2yg",
+      "title": "Reading StarCloud’s Whitepaper So You Don’t Have To",
+      "channel": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "published_at": "2026-06-27T16:00:16Z",
+      "duration_seconds": 1261,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 758047,
+      "like_count": 32720,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 0.9750115740740741,
+      "first": 1796237134,
+      "last": 1796321375,
+      "quotes": [
+        {
+          "author": "everyone",
+          "text": "There is almost no cooling in space. Any cooling you get is from radiators, which would be many square kilometres in size for even a tiny data centre. When you factor in the power required to pump the coolant and the vulnerability and maintenance requirements of the coolant pipes, you realize the idea is dumb as shit. https://youtu.be/_qpdUNMt2yg?si=r0dJ-QEV",
+          "url": "https://news.ycombinator.com/item?id=50733699"
+        },
+        {
+          "author": "timmytokyo",
+          "text": "It's possible, but wildly impractical. https://www.youtube.com/watch?v=_qpdUNMt2yg https://spectrum.ieee.org/orbital-data-centers-heat",
+          "url": "https://news.ycombinator.com/item?id=50740613"
+        },
+        {
+          "author": "Balgair",
+          "text": "https://www.youtube.com/watch?v=_qpdUNMt2yg RealEngineering on YT has a very good breakdown of the Starcloud whitepaper from March. Good numbers on a very silly idea. The gist: The numbers are just wild. Compute and power: Nvidia GB200 NVL72 rack: 72 GPUs, 36 CPU cores, 17 TB RAM, up to 720,000 TFlops FP8 = 720 PFlops. Power draw: ~120 kW / rack ( ~60 houses",
+          "url": "https://news.ycombinator.com/item?id=50749977"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/_qpdUNMt2yg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9znOFW6Bvg4",
+      "title": "The Laravel You Know, Written in Rust",
+      "channel": "Laravel",
+      "channel_id": "UCfO2GiQwb-cwJTb1CuRSkwg",
+      "published_at": "2026-12-01T18:56:28Z",
+      "duration_seconds": 978,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 199639,
+      "like_count": 5408,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 0.4653009259259259,
+      "first": 1796154315,
+      "last": 1796194517,
+      "quotes": [
+        {
+          "author": "pier25",
+          "text": "This overview with Taylor is pretty good: https://www.youtube.com/watch?v=9znOFW6Bvg4",
+          "url": "https://news.ycombinator.com/item?id=50720019"
+        },
+        {
+          "author": "pratzc07",
+          "text": "Laravel in Rust [video]",
+          "url": "https://news.ycombinator.com/item?id=50721291"
+        },
+        {
+          "author": "Imustaskforhelp",
+          "text": "The Laravel You Know, Written in Rust [video]",
+          "url": "https://news.ycombinator.com/item?id=50726017"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9znOFW6Bvg4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "M1si1y5lvkk",
+      "title": "No one can force me to have a secure website!!!",
+      "channel": "suckerpinch",
+      "channel_id": "UC3azLjQuz9s5qk76KEXaTvA",
+      "published_at": "2026-04-13T23:10:04Z",
+      "duration_seconds": 2110,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 235681,
+      "like_count": 15375,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 1.1734027777777778,
+      "first": 1796306454,
+      "last": 1796407836,
+      "quotes": [
+        {
+          "author": "sph",
+          "text": "What is the man-in-the-middle going to steal, the contents of this static page? Here's some Tom7 counter-propaganda: https://www.youtube.com/watch?v=M1si1y5lvkk",
+          "url": "https://news.ycombinator.com/item?id=50745789"
+        },
+        {
+          "author": "dlcarrier",
+          "text": "See also: curl -o- ( https://youtu.be/M1si1y5lvkk?t=1902 or watch the whole video; it's excelent)",
+          "url": "https://news.ycombinator.com/item?id=50764564"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/M1si1y5lvkk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Dk0wmAuejrw",
+      "title": "I Made My Own GTA in Under 1 MB",
+      "channel": "ShayDex",
+      "channel_id": "UCXmPlygfznxedlXw3MWat1g",
+      "published_at": "2026-11-21T21:15:00Z",
+      "duration_seconds": 860,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 282778,
+      "like_count": 5723,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.8792592592592593,
+      "first": 1795893200,
+      "last": 1795969168,
+      "quotes": [
+        {
+          "author": "saikiran91",
+          "text": "Someone Made GTA in Under 1 MB [video]",
+          "url": "https://news.ycombinator.com/item?id=50681019"
+        },
+        {
+          "author": "doppp",
+          "text": "I Made My Own GTA in Under 1 MB",
+          "url": "https://news.ycombinator.com/item?id=50689331"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Dk0wmAuejrw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Lbnb_HZP9io",
+      "title": "The Europa Concept (Full Documentary)",
+      "channel": "NASA",
+      "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "published_at": "2026-12-03T20:59:53Z",
+      "duration_seconds": 3767,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 102547,
+      "like_count": 2999,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.6426041666666666,
+      "first": 1796341362,
+      "last": 1796396883,
+      "quotes": [
+        {
+          "author": "kristianpaul",
+          "text": "The Europa Concept (Full Documentary) [video]",
+          "url": "https://news.ycombinator.com/item?id=50754148"
+        },
+        {
+          "author": "progval",
+          "text": "The Europa Concept [video]",
+          "url": "https://news.ycombinator.com/item?id=50761822"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Lbnb_HZP9io/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "U-RBNbr5TYA",
+      "title": "Claude is Detecting Exoplanets?!",
+      "channel": "Cool Worlds",
+      "channel_id": "UCGHZpIpAWJQ-Jy_CeCdXhMA",
+      "published_at": "2026-11-27T17:02:19Z",
+      "duration_seconds": 1423,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 144302,
+      "like_count": 3174,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.11680555555555555,
+      "first": 1795999124,
+      "last": 1796009216,
+      "quotes": [
+        {
+          "author": "maxall4",
+          "text": "Opinion from a professor at Columbia: https://www.youtube.com/watch?v=U-RBNbr5TYA",
+          "url": "https://news.ycombinator.com/item?id=50694195"
+        },
+        {
+          "author": "pokstad",
+          "text": "David Kipping of Cool Worlds recently did a video on Claude finding exoplanets: https://youtu.be/U-RBNbr5TYA",
+          "url": "https://news.ycombinator.com/item?id=50695409"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/U-RBNbr5TYA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ZDDf62O26-o",
+      "title": "We're Here To Help (Official Feature Film)",
+      "channel": "KIWITV",
+      "channel_id": "UCJAMNgEmwhs_UYWKJW9qYog",
+      "published_at": "2023-11-05T20:18:53Z",
+      "duration_seconds": 5143,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 3843,
+      "like_count": 61,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795856685,
+      "last": 1795856685,
+      "quotes": [
+        {
+          "author": "pseudohadamard",
+          "text": "An acquaintance of mine has a long history of being a bit of a thorn in the government's side. Nothing illegal, he just likes to publicly point out when the emperor has no clothes. Eventually when they'd got too tired of him he was suddenly investigated by the IRS who manged to find some minor discrepancy in his tax filings, probably the same as you could wi",
+          "url": "https://news.ycombinator.com/item?id=50675956"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ZDDf62O26-o/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "xvyYPVkkztQ",
+      "title": "I completely restored an Iconic IBM ThinkPad 701C Butterfly laptop from 1995",
+      "channel": "polymatt",
+      "channel_id": "UCTROtIF7bDJc5klVGRzsMQw",
+      "published_at": "2023-10-02T13:38:10Z",
+      "duration_seconds": 1218,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 54175,
+      "like_count": 2053,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795879728,
+      "last": 1795879728,
+      "quotes": [
+        {
+          "author": "tomatofu",
+          "text": "I completely restored an IBM ThinkPad 701C laptop from 1995 (2023) [video]",
+          "url": "https://news.ycombinator.com/item?id=50678632"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/xvyYPVkkztQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "tzzg8CVkl2A",
+      "title": "What tipped the scales for Clojure - Brendan Foote (Clojure/Conj 2026)",
+      "channel": "ClojureTV",
+      "channel_id": "UCaLlzGqiPE2QRj6sSOawJRg",
+      "published_at": "2026-11-19T13:56:39Z",
+      "duration_seconds": 2283,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 11794,
+      "like_count": 73,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795880382,
+      "last": 1795880382,
+      "quotes": [
+        {
+          "author": "avtar",
+          "text": "Listened to this a couple days ago: https://m.youtube.com/watch?v=tzzg8CVkl2A Besides immutability and iterating with the repl, another point made was apparently more efficient context window usage due to fewer lines of Clojure code compared to alternatives.",
+          "url": "https://news.ycombinator.com/item?id=50678750"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/tzzg8CVkl2A/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "M6ZHDJeG-dI",
+      "title": "Computing in freedom with GNU Emacs",
+      "channel": "Protesilaos",
+      "channel_id": "UC0uTPqBCFIpZxlz_Lv1tk_g",
+      "published_at": "2026-03-13T11:16:53Z",
+      "duration_seconds": 2561,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 11706,
+      "like_count": 456,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795886385,
+      "last": 1795886385,
+      "quotes": [
+        {
+          "author": "Tomte",
+          "text": "Computing in freedom with GNU Emacs [video]",
+          "url": "https://news.ycombinator.com/item?id=50679777"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/M6ZHDJeG-dI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "MyuEwb9fCp0",
+      "title": "IWP9 2025 - Day 2",
+      "channel": "Plan 9 Foundation",
+      "channel_id": "UCGo-W1xUYhT0E8a0pj2Behg",
+      "published_at": "2025-05-23T21:47:47Z",
+      "duration_seconds": 26587,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 770,
+      "like_count": 31,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795886888,
+      "last": 1795886888,
+      "quotes": [
+        {
+          "author": "aap_",
+          "text": "Saw it earlier already and this is really cute!! I also wrote my own window system for Plan 9, lola, and presented it last year at iwp9, talk is on youtube for anyone interested: https://www.youtube.com/watch?v=MyuEwb9fCp0",
+          "url": "https://news.ycombinator.com/item?id=50679881"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/MyuEwb9fCp0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "P2fJerxKeZ8",
+      "title": "The Rise of Microsoft Windows Part 3: Windows 3.0",
+      "channel": "Another Boring Topic",
+      "channel_id": "UCKhTar8KGR3DL8BdZc-PosQ",
+      "published_at": "2026-11-28T17:00:06Z",
+      "duration_seconds": 5365,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 25613,
+      "like_count": 905,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795897149,
+      "last": 1795897149,
+      "quotes": [
+        {
+          "author": "st_goliath",
+          "text": "The Rise of Microsoft Windows Part 3: Windows 3.0 [video]",
+          "url": "https://news.ycombinator.com/item?id=50681614"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/P2fJerxKeZ8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "21j_OCNLuYg",
+      "title": "Life is easy. Why do we make it so hard? | Jon Jandai | TEDxDoiSuthep",
+      "channel": "TEDx Talks",
+      "channel_id": "UCsT0YIqwnpJCM-mx7-gSA4Q",
+      "published_at": "2011-08-03T16:55:03Z",
+      "duration_seconds": 910,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 16064207,
+      "like_count": 393118,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795927608,
+      "last": 1795927608,
+      "quotes": [
+        {
+          "author": "jodrellblank",
+          "text": "Weird, there’s a guy from Thailand who has a TED talk about his life where he spends most of his time reading, because farming and fishing for food for his family and village take so little time. And that’s after the time he spends helping people build homes out of clay in a few weeks each. Jon Jandai, he’s not a noble savage, his life isn’t brutish and shor",
+          "url": "https://news.ycombinator.com/item?id=50685076"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/21j_OCNLuYg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "OEtYb0B2fYE",
+      "title": "clifr Linux Time Travel system TUI",
+      "channel": "Linux Jedi",
+      "channel_id": "UC7JroPdl_MWQ1V73BvJovlg",
+      "published_at": "2026-11-29T05:04:19Z",
+      "duration_seconds": 658,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 13,
+      "like_count": 1,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795935044,
+      "last": 1795935044,
+      "quotes": [
+        {
+          "author": "jlrueda",
+          "text": "Follow-up: clifr 0.3.0 has this now, as clifr tui. clifr --since \"2 days ago\" tui It does most of what you described: - A timeline with CPU, memory, load and I/O pressure graphs. You can scroll it a sample or a column at a time, jump to a time you type, and zoom in and out, so you can open a whole day, find the spike and zoom to it. - Events marked on the ti",
+          "url": "https://news.ycombinator.com/item?id=50685609"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/OEtYb0B2fYE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hJ1-BgIanB4",
+      "title": "The Government's Biggest Failure - $2M/day for 10,000 Years",
+      "channel": "Two Bit da Vinci",
+      "channel_id": "UCEgYhf84VjXDz-W7a9-rdCQ",
+      "published_at": "2026-11-28T12:48:24Z",
+      "duration_seconds": 835,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 81035,
+      "like_count": 2183,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795942577,
+      "last": 1795942577,
+      "quotes": [
+        {
+          "author": "xbmcuser",
+          "text": "The Super El Niño Just Exposed the US Nuclear Waste Problem [video]",
+          "url": "https://news.ycombinator.com/item?id=50686168"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hJ1-BgIanB4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "-ieJwYq4j-o",
+      "title": "How To Build A Jet Engine From Scratch",
+      "channel": "Y Combinator",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "published_at": "2026-11-24T15:00:08Z",
+      "duration_seconds": 953,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 461361,
+      "like_count": 5258,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795965677,
+      "last": 1795965677,
+      "quotes": [
+        {
+          "author": "tim333",
+          "text": "It seems a bit negative about YC > I don’t think Y Combinator realizes that they are the fluff. They’re the substanceless void that exists for posturing and nothing else. Googling, the total value of companies founded there seems to be about $1tn which puts them up amongst the larger enterprises in the world. For comparison the largest UK (where I am) compan",
+          "url": "https://news.ycombinator.com/item?id=50688773"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/-ieJwYq4j-o/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "2hgjgycOU_0",
+      "title": "Inside The Startup Building Reusable Rockets",
+      "channel": "Y Combinator",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "published_at": "2026-01-08T15:00:11Z",
+      "duration_seconds": 944,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 46656,
+      "like_count": 1485,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795965677,
+      "last": 1795965677,
+      "quotes": [
+        {
+          "author": "tim333",
+          "text": "It seems a bit negative about YC > I don’t think Y Combinator realizes that they are the fluff. They’re the substanceless void that exists for posturing and nothing else. Googling, the total value of companies founded there seems to be about $1tn which puts them up amongst the larger enterprises in the world. For comparison the largest UK (where I am) compan",
+          "url": "https://news.ycombinator.com/item?id=50688773"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/2hgjgycOU_0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "BE73kGp6Uok",
+      "title": "Quake Mod: Slide",
+      "channel": "Dylan Sang",
+      "channel_id": "UCgHlGleeWr9WOJML8we_mLw",
+      "published_at": "2023-11-19T00:03:17Z",
+      "duration_seconds": 616,
+      "default_audio_language": "zxx",
+      "default_language": "en",
+      "view_count": 859,
+      "like_count": 19,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795965729,
+      "last": 1795965729,
+      "quotes": [
+        {
+          "author": "pimlottc",
+          "text": "There was an earlier mod for Quake called Slide [0] [1] that converted it into a hoverboard racing game. That one definitely tweaked the physics a bit but it was quite fun, especially in multiplayer! 0: https://quakeslide.rileylabrecque.com/ 1: https://youtu.be/BE73kGp6Uok",
+          "url": "https://news.ycombinator.com/item?id=50688786"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/BE73kGp6Uok/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "oHVWdP_qSEE",
+      "title": "Elon Musk Sued His Ex-Tesla Optimus Lead. He Kept Building Robot Hands | Jay Li, (YC W25)",
+      "channel": "Deeptech Decoded with Nihal Kurth",
+      "channel_id": "UCQAGoViEuIifbq291_1jO_Q",
+      "published_at": "2026-11-12T16:49:22Z",
+      "duration_seconds": 4660,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 351,
+      "like_count": 13,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795971391,
+      "last": 1795971391,
+      "quotes": [
+        {
+          "author": "nsiradze",
+          "text": "Tesla sued its ex-Optimus lead. He kept building robot hands [video]",
+          "url": "https://news.ycombinator.com/item?id=50689742"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/oHVWdP_qSEE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "J9WpNdQYYoo",
+      "title": "MIT Physicist EXPOSES Anthropic’s Plan For Total Domination",
+      "channel": "Novara Media",
+      "channel_id": "UCOzMAa6IhV6uwYQATYG_2kg",
+      "published_at": "2026-11-20T21:00:34Z",
+      "duration_seconds": 2044,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 1014881,
+      "like_count": 15810,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796004643,
+      "last": 1796004643,
+      "quotes": [
+        {
+          "author": "gmmachine",
+          "text": "I agree with you, the signal to noise is harder and harder to discern each year, until reality becomes a paracosm of itself. Some of those same MIT professors', on the review board noted in the article posted, colleagues believe (Mis)Anthropic is trying to overthrow humanity itself: https://www.youtube.com/watch?v=J9WpNdQYYoo Or maybe they're just on the Ant",
+          "url": "https://news.ycombinator.com/item?id=50694875"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/J9WpNdQYYoo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "2176dnVR02E",
+      "title": "'You're with the billionaires or you're with the people' — Interview with Gil Duran | DW News",
+      "channel": "DW News",
+      "channel_id": "UCknLrEdhRCp1aegoMqRaCZg",
+      "published_at": "2026-10-21T02:40:08Z",
+      "duration_seconds": 1461,
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "view_count": 1367588,
+      "like_count": 20448,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796039655,
+      "last": 1796039655,
+      "quotes": [
+        {
+          "author": "go_elmo",
+          "text": "Aparently \"no government money\" is a key requirement for autocracy - citing peter thiel along the lines of \"technology allows to go beyond democracy - not requiring compromises\" The Journalist Gil Duran spent years investigating this in detail - a very crisp interview of DW with him - think hes very clear with arguments and justifications thereof - which are",
+          "url": "https://news.ycombinator.com/item?id=50698729"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/2176dnVR02E/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6UtaGcy2Q2U",
+      "title": "Evidence for Inevitable Antitrust Trials & Market Collusion Committee Hearings",
+      "channel": "Gamers Nexus",
+      "channel_id": "UChIs72whgZI9w6d6FhwGGHA",
+      "published_at": "2026-11-30T00:28:53Z",
+      "duration_seconds": 2079,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 830670,
+      "like_count": 24628,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796045561,
+      "last": 1796045561,
+      "quotes": [
+        {
+          "author": "Betelbuddy",
+          "text": "Evidence for Inevitable Antitrust Trials and Market Collusion Committee Hearings",
+          "url": "https://news.ycombinator.com/item?id=50699567"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6UtaGcy2Q2U/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hISbyatih44",
+      "title": "PiDP10 - Computerphile",
+      "channel": "Computerphile",
+      "channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+      "published_at": "2026-07-29T15:00:33Z",
+      "duration_seconds": 881,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 20609,
+      "like_count": 838,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796046817,
+      "last": 1796046817,
+      "quotes": [
+        {
+          "author": "DonHopkins",
+          "text": "Thanks for getting it! It is a ton of fun, and this is just the first step. The Machine Room is a set of machines emulated in TypeScript in the browser. So far it has three: a PDP-7 with its Type 340 vector display and light pen (running Heinz Lemke's 1972 PIXIE/SYMELEC drawing program, Mitch Bradley's Forth with turtle graphics, DUEL, LANDER, and UNIX), an ",
+          "url": "https://news.ycombinator.com/item?id=50699845"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hISbyatih44/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "R_g4nT4a28U",
+      "title": "Revolutionary Air Conditioner!",
+      "channel": "Tech Ingredients",
+      "channel_id": "UCVSHXNNBitaPd5lYz48--yg",
+      "published_at": "2019-07-03T17:30:00Z",
+      "duration_seconds": 1970,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 3311400,
+      "like_count": 106761,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796056610,
+      "last": 1796056610,
+      "quotes": [
+        {
+          "author": "evo",
+          "text": "I wonder if this is similar in principal to the DIY setup that Tech Ingredients experimented with a few years ago: https://www.youtube.com/watch?v=R_g4nT4a28U",
+          "url": "https://news.ycombinator.com/item?id=50702045"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/R_g4nT4a28U/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "8VbwWVvw-zI",
+      "title": "How Villagers \"Read\" Your Letters in Animal Crossing",
+      "channel": "Hunter R.",
+      "channel_id": "UCroqqI7XwD828o0rAvAF8iw",
+      "published_at": "2024-12-24T21:09:51Z",
+      "duration_seconds": 587,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2806317,
+      "like_count": 102583,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796057605,
+      "last": 1796057605,
+      "quotes": [
+        {
+          "author": "minimaxir",
+          "text": "How Villagers \"Read\" Your Letters in Animal Crossing (2024) [video]",
+          "url": "https://news.ycombinator.com/item?id=50702305"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/8VbwWVvw-zI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "dqKFS1p1ivo",
+      "title": "How does telephone ringing work?",
+      "channel": "Connections Museum",
+      "channel_id": "UCm87i_qG_B-rRvG7NWqyVLw",
+      "published_at": "2022-02-18T13:00:32Z",
+      "duration_seconds": 754,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 102421,
+      "like_count": 4741,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796072620,
+      "last": 1796072620,
+      "quotes": [
+        {
+          "author": "doctoboggan",
+          "text": "How does telephone ringing work? [video]",
+          "url": "https://news.ycombinator.com/item?id=50706313"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/dqKFS1p1ivo/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Hzz_d9Y44ZE",
+      "title": "Some DVD re-releases got cheapened out in a weird way (or may not even be legit!)",
+      "channel": "Technology Connextras",
+      "channel_id": "UClRwC5Vc8HrB6vGx6Ti-lhA",
+      "published_at": "2025-10-09T16:46:53Z",
+      "duration_seconds": 1079,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 946399,
+      "like_count": 49672,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796099303,
+      "last": 1796099303,
+      "quotes": [
+        {
+          "author": "vel0city",
+          "text": "Alec from Technology Connections mentioned this in his Technology Connextras youtube series. https://www.youtube.com/watch?v=Hzz_d9Y44ZE",
+          "url": "https://news.ycombinator.com/item?id=50710777"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Hzz_d9Y44ZE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "N1TEjTeQeg0",
+      "title": "Prof. Geoffrey Hinton - \"Will digital intelligence replace biological intelligence?\" Romanes Lecture",
+      "channel": "University of Oxford",
+      "channel_id": "UCK8f1CUe8y403u3b0gCINww",
+      "published_at": "2024-02-29T12:02:25Z",
+      "duration_seconds": 2214,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 339748,
+      "like_count": 7602,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796118299,
+      "last": 1796118299,
+      "quotes": [
+        {
+          "author": "YeGoblynQueenne",
+          "text": ">> So far no model has one shotted a proof that passes Lean without a large number of back and forth with a human and/or Lean. Not only that but no LLM-Generated proof will ever be trusted without it being formalized in, and verified by, either Lean or another proof assistant. None of the recent breakthroughs in mathematics by AI would be possible if it wasn",
+          "url": "https://news.ycombinator.com/item?id=50712792"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/N1TEjTeQeg0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "C1m-Uy4nuQA",
+      "title": "Mathieu Ropert: The State of Package Management in C++",
+      "channel": "SwedenCpp",
+      "channel_id": "UC_LAXFBuK7J2J6NLiYzdPEA",
+      "published_at": "2019-03-04T10:59:00Z",
+      "duration_seconds": 5529,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2046,
+      "like_count": 27,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796119140,
+      "last": 1796119140,
+      "quotes": [
+        {
+          "author": "whizzter",
+          "text": "The core we've always fought with is that most *nix tools (both package managers and build tools) cares about \"building for home on my machine\" (nix does seem to have some separation at least) whilst many developers target crossplatform or multi-targets. C/C++ has many Windows (where Release / Debug are different build profiles for better or worse), Embedded",
+          "url": "https://news.ycombinator.com/item?id=50712899"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/C1m-Uy4nuQA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "lBx86QE4k3s",
+      "title": "The Love of My Life (and Why I Need to Share It with You) | Ann Patchett | TED",
+      "channel": "TED",
+      "channel_id": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "published_at": "2026-06-09T17:15:11Z",
+      "duration_seconds": 894,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 130678,
+      "like_count": 3816,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796169192,
+      "last": 1796169192,
+      "quotes": [
+        {
+          "author": "simonebrunozzi",
+          "text": "The Love of My Life [video]",
+          "url": "https://news.ycombinator.com/item?id=50722898"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/lBx86QE4k3s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Qp0rCU49lMs",
+      "title": "Michael Levin: Hidden Reality of Alien Intelligence & Biological Life | Lex Fridman Podcast #486",
+      "channel": "Lex Fridman",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "published_at": "2025-11-30T19:30:21Z",
+      "duration_seconds": 11889,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 1018489,
+      "like_count": 14776,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796171949,
+      "last": 1796171949,
+      "quotes": [
+        {
+          "author": "metroholografix",
+          "text": "His last interview with Fridman [1] was probably the best I've seen and clearly lays out a best-of outline of his work, including a well-done visual presentation for the sorting algorithms part that I'm not going to spoil here. [1] https://www.youtube.com/watch?v=Qp0rCU49lMs",
+          "url": "https://news.ycombinator.com/item?id=50723378"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Qp0rCU49lMs/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ye8MOfxD5nU",
+      "title": "Joe Rogan Experience #2234 - Marc Andreessen",
+      "channel": "PowerfulJRE",
+      "channel_id": "UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "published_at": "2024-11-26T18:00:42Z",
+      "duration_seconds": 11326,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 3034996,
+      "like_count": 55886,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796236020,
+      "last": 1796236020,
+      "quotes": [
+        {
+          "author": "brightball",
+          "text": "Jensen is the biggest advocate for open models. He's a threat to the regulators. The Biden admin was openly telling people not to pursue AI because it was going to be government controlled. You'll see a dog and pony show of public hearings as soon as the Democrats have the house going after every figure pushing for open models and decentralization. Anyone op",
+          "url": "https://news.ycombinator.com/item?id=50733297"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ye8MOfxD5nU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "oU5sV1ljTzs",
+      "title": "Redvers Davies - My Little Claude: Codegen Isn’t Magic",
+      "channel": "Carolina Code Conference",
+      "channel_id": "UCHd04Vqb3Kvh4EJrEFdMy4A",
+      "published_at": "2026-10-07T16:25:32Z",
+      "duration_seconds": 1738,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 105,
+      "like_count": 3,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796247207,
+      "last": 1796247207,
+      "quotes": [
+        {
+          "author": "btown",
+          "text": "That's a great talk, and it has a resonant quote: \"If you let your LLM us a general purpose language, your LLM has to solve all those hard problems instead. Good languages make the illegal impossible.\" I think there's some truth here: linters and compilers for general purpose languages are only so powerful, and LLMs will always be tempted to use patterns the",
+          "url": "https://news.ycombinator.com/item?id=50736579"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/oU5sV1ljTzs/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6ihrGNGesfI",
+      "title": "Lawyer.  Passport.  Locksmith.  Gun.  (A Talk About Risk & Preparedness)",
+      "channel": "DeviantOllam",
+      "channel_id": "UC4dxXZQq-ofAadUWbqhoceQ",
+      "published_at": "2022-11-07T16:00:09Z",
+      "duration_seconds": 4890,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 196297,
+      "like_count": 9081,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796255383,
+      "last": 1796255383,
+      "quotes": [
+        {
+          "author": "gessha",
+          "text": "“Lawyer, passport, locksmith, gun” is a great talk about thinking and preparing for situations that might throw your world upside down. https://youtu.be/6ihrGNGesfI",
+          "url": "https://news.ycombinator.com/item?id=50738398"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6ihrGNGesfI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "RUhdmIFpb-w",
+      "title": "The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documentary",
+      "channel": "The Wall Street Journal",
+      "channel_id": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "published_at": "2026-08-13T01:00:17Z",
+      "duration_seconds": 1920,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 10484616,
+      "like_count": 20454,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796271165,
+      "last": 1796271165,
+      "quotes": [
+        {
+          "author": "Barrin92",
+          "text": "they do, collectively that is. North Korea's estimated to earn about a billion annually. This isn't just a few guy with a laptop, they have whole networks of fake remote employment, student visa forgeries, fake local companies and so on. And consider the amount of information they extract from private businesses. WSJ had a good documentary on it: https://you",
+          "url": "https://news.ycombinator.com/item?id=50740664"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/RUhdmIFpb-w/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "PDCKNDitH38",
+      "title": "VCF East XI - Kenbak 1 Tech Support",
+      "channel": "Vintage Computer Federation",
+      "channel_id": "UCKdBVD2wVUkuJQZhxGvVr0Q",
+      "published_at": "2016-05-28T16:00:19Z",
+      "duration_seconds": 815,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 821,
+      "like_count": 21,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796291480,
+      "last": 1796291480,
+      "quotes": [
+        {
+          "author": "oldnetguy",
+          "text": "John Blankenbaker at Vintage Computer Festival in 2016 https://youtu.be/PDCKNDitH38?si=9wJop9vHzQG1wNha",
+          "url": "https://news.ycombinator.com/item?id=50743298"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/PDCKNDitH38/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "PJnJ8mK3Q3g",
+      "title": "Plastic Recycling is an Actual Scam | Climate Town",
+      "channel": "Climate Town",
+      "channel_id": "UCuVLG9pThvBABcYCm7pkNkA",
+      "published_at": "2020-12-17T16:29:52Z",
+      "duration_seconds": 525,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1923922,
+      "like_count": 99497,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796309768,
+      "last": 1796309768,
+      "quotes": [
+        {
+          "author": "cogman10",
+          "text": "Very similar to recycling ads and programs in the US. Corporations are spending big money showing how good they are at recycling and how if there's a problem it's the dumb customers for not binning stuff properly. All a distraction to avoid new environmental regulations from coming into play to force them to change practices. It turns the problem of waste an",
+          "url": "https://news.ycombinator.com/item?id=50746647"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/PJnJ8mK3Q3g/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "huAwz_BR8WM",
+      "title": "Demis Hassabis On What AI Will Do Next",
+      "channel": "Two Minute Papers",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "published_at": "2026-05-25T17:49:30Z",
+      "duration_seconds": 1288,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 169483,
+      "like_count": 7604,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796310834,
+      "last": 1796310834,
+      "quotes": [
+        {
+          "author": "tim333",
+          "text": "Here's Hassabis explaining their strategy https://youtu.be/huAwz_BR8WM?t=295",
+          "url": "https://news.ycombinator.com/item?id=50746968"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/huAwz_BR8WM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "dBQAo6pEweE",
+      "title": "Who Am I? - The Mysterious Thing You Always Are",
+      "channel": "Pursuit of Wonder",
+      "channel_id": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+      "published_at": "2020-07-15T16:02:24Z",
+      "duration_seconds": 862,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 1039430,
+      "like_count": 49102,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796326456,
+      "last": 1796326456,
+      "quotes": [
+        {
+          "author": "bongofizzbuzz",
+          "text": "Identity is a amorphous concept. Think like this. There is no core called water to which water molecules are attached. The h2o molecules collectively form water. Who Am I? - The Mysterious Thing You Always Are https://youtu.be/dBQAo6pEweE",
+          "url": "https://news.ycombinator.com/item?id=50751230"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/dBQAo6pEweE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "jZ38C-M3tyk",
+      "title": "Modernizing a Vintage Car",
+      "channel": "Ronald Finger",
+      "channel_id": "UCgvRHIimO6otkQ4Dcl_9YqQ",
+      "published_at": "2025-11-30T20:33:05Z",
+      "duration_seconds": 1884,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 9955469,
+      "like_count": 382323,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796329514,
+      "last": 1796329514,
+      "quotes": [
+        {
+          "author": "switchbak",
+          "text": "You ask, and YouTube provides: https://www.youtube.com/watch?v=jZ38C-M3tyk Spoiler: not much! Also - that's a really fun video if you're into enthusiastic amateur wrongheaded inspiring hacks.",
+          "url": "https://news.ycombinator.com/item?id=50751894"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/jZ38C-M3tyk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "kXMGtFHSnDQ",
+      "title": "Riemann Is Proven. What Does That Mean For Math And The Rest Of Us?",
+      "channel": "The Rest Is Science",
+      "channel_id": "UCThg2IH7bNbIQF0hmXA9ECw",
+      "published_at": "2026-12-03T00:05:35Z",
+      "duration_seconds": 2702,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 877800,
+      "like_count": 16459,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796330983,
+      "last": 1796330983,
+      "quotes": [
+        {
+          "author": "noworld",
+          "text": "Riemann Is Proven. What Does That Mean for the Rest of Us?",
+          "url": "https://news.ycombinator.com/item?id=50752257"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/kXMGtFHSnDQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hEUO6pjwFOo",
+      "title": "Intelligence and Stupidity: The Orthogonality Thesis",
+      "channel": "Robert Miles AI Safety ",
+      "channel_id": "UCLB7AzTwc6VFZrBsO2ucBMg",
+      "published_at": "2018-01-11T19:53:43Z",
+      "duration_seconds": 783,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 710369,
+      "like_count": 37413,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796334888,
+      "last": 1796334888,
+      "quotes": [
+        {
+          "author": "troupo",
+          "text": "On top of that there's also a question of \"are AIs goals compatible with ours at all?\". They could very well be orthogonal, also with disastrous results. An online acquaintance of mine had a nice blog post about AI alignment some time back. Sadly only in Russian: https://vas3k.blog/blog/ai_alignment/ LLM translation of relevant paragraphs: --- start quote --",
+          "url": "https://news.ycombinator.com/item?id=50753009"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hEUO6pjwFOo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "MzRCDLre1b4",
+      "title": "Some light quantum mechanics (with minutephysics)",
+      "channel": "3Blue1Brown",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "published_at": "2017-09-13T14:06:26Z",
+      "duration_seconds": 1342,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 2220663,
+      "like_count": 55391,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796347153,
+      "last": 1796347153,
+      "quotes": [
+        {
+          "author": "naishoya",
+          "text": "As has been pointed out already, the primary utility of this light source is coherence and 'tiny'-ness. The coherency at this scale can be used for waveform/polarizations interactions which can be used for neat tricks akin to what LIGO does (many many orders of magnitude larger), and these neat tricks may have direct and indirect application for quantum calc",
+          "url": "https://news.ycombinator.com/item?id=50755061"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/MzRCDLre1b4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "T7otq1M6b-s",
+      "title": "Nintendo and the Minnesota State Lottery",
+      "channel": "The Video Game History Foundation",
+      "channel_id": "UCicVsS0zrUPrA3RaOJO5oBg",
+      "published_at": "2026-12-03T20:00:21Z",
+      "duration_seconds": 1692,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 24274,
+      "like_count": 1437,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796384344,
+      "last": 1796384344,
+      "quotes": [
+        {
+          "author": "skibz",
+          "text": "Nintendo and the Minnesota State Lottery [video]",
+          "url": "https://news.ycombinator.com/item?id=50759471"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/T7otq1M6b-s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "iby5UisN_js",
+      "title": "Everything We Know About Atmospheric Rivers - And Why It's Concerning",
+      "channel": "Critical Latitude",
+      "channel_id": "UC-B_N99g4MMJbv4xQ4sJYxg",
+      "published_at": "2026-12-03T23:35:34Z",
+      "duration_seconds": 1512,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 58826,
+      "like_count": 1741,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796386158,
+      "last": 1796386158,
+      "quotes": [
+        {
+          "author": "silver92bullet",
+          "text": "Atmospheric Rivers Mapped [video]",
+          "url": "https://news.ycombinator.com/item?id=50759714"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/iby5UisN_js/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "37wFVVVZlVU",
+      "title": "Let's #TalkConcurrency Panel Discussion with Sir Tony Hoare, Joe Armstrong, and Carl Hewitt",
+      "channel": "Erlang Solutions",
+      "channel_id": "UCKrD_GYN3iDpG_uMmADPzJQ",
+      "published_at": "2019-02-19T18:08:25Z",
+      "duration_seconds": 4005,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 13292,
+      "like_count": 362,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796394920,
+      "last": 1796394920,
+      "quotes": [
+        {
+          "author": "notpublic",
+          "text": "May I recommend the following 2 talks on this subject: https://www.youtube.com/watch?v=37wFVVVZlVU Panel Discussion with Sir Tony Hoare, Joe Armstrong, and Carl Hewitt https://www.youtube.com/watch?v=7erJ1DV_Tlo Hewitt, Meijer and Szyperski: The Actor Model (everything you wanted to know...) The first one is a rare gem: a conversation among the creators of t",
+          "url": "https://news.ycombinator.com/item?id=50761360"
+        }
+      ],
+      "classic_speech": true,
+      "classic_speech_reasons": [
+        "C_speaker_duration"
+      ],
+      "thumb": "https://i.ytimg.com/vi/37wFVVVZlVU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "uvHhrPY8bwY",
+      "title": "See Through Nanite — How Unreal Engine 5 Draws Billions of Triangles",
+      "channel": "Dingli Luo",
+      "channel_id": "UCXrzcrzm4myUXTAbykYw3hg",
+      "published_at": "2026-11-23T11:36:19Z",
+      "duration_seconds": 3193,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 2444,
+      "like_count": 52,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796402500,
+      "last": 1796402500,
+      "quotes": [
+        {
+          "author": "ibobev",
+          "text": "See Through Nanite – How Unreal Engine 5 Draws Billions of Triangles [video]",
+          "url": "https://news.ycombinator.com/item?id=50763221"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/uvHhrPY8bwY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ccx8Z1Ieols",
+      "title": "Anthropic’s “Bombshell” Just Blew Up the AI Hype Machine",
+      "channel": "House of El: AI",
+      "channel_id": "UCsoc5Ad-fC7wWie2PH4rPcw",
+      "published_at": "2026-12-04T14:00:10Z",
+      "duration_seconds": 1192,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 87615,
+      "like_count": 7886,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796416320,
+      "last": 1796416320,
+      "quotes": [
+        {
+          "author": "shantnutiwari",
+          "text": "Anthropic's \"Bombshell\" Just Blew Up the AI Hype Machine [video]",
+          "url": "https://news.ycombinator.com/item?id=50766409"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ccx8Z1Ieols/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
