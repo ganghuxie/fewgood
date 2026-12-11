@@ -2,7 +2,7 @@
   "generated_at": "2026-12-04T20:52:10Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 749,
+  "count": 748,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -17531,44 +17531,6 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/b0EF0VTs9Dc/maxresdefault.jpg",
-      "thumb_kind": "maxresdefault",
-      "thumb_verified": true
-    },
-    {
-      "id": "GqmsQeSzMdw",
-      "title": "Constraints Liberate, Liberties Constrain — Runar Bjarnason",
-      "channel": "Scala World",
-      "channel_id": "UCc0j7uOItUDh7vEvPb-TeCg",
-      "published_at": "2016-01-04T11:09:25Z",
-      "duration_seconds": 3100,
-      "default_audio_language": "en",
-      "default_language": "en",
-      "view_count": 44310,
-      "like_count": 892,
-      "recommenders": 17,
-      "months": 16,
-      "span_days": 3479.162638888889,
-      "first": 1464985100,
-      "last": 1765584752,
-      "quotes": [
-        {
-          "author": "harveywi",
-          "text": "> Constraints provide freedom. For a great video on this, see Runar Bjarnason's talk \"Constraints Liberate, Liberties Constrain\" ( https://www.youtube.com/watch?v=GqmsQeSzMdw ).",
-          "url": "https://news.ycombinator.com/item?id=11832943"
-        },
-        {
-          "author": "bjz_",
-          "text": "Came across this Dijkstra quote via https://www.youtube.com/watch?v=GqmsQeSzMdw > The purpose of abstraction is not to be vague, but to create a new semantic level in which one can be absolutely precise By taking away all the non-essential things and leaving only on what you need, it allows you to truly understand the structures that you are studying. Defini",
-          "url": "https://news.ycombinator.com/item?id=12193313"
-        },
-        {
-          "author": "sakoht",
-          "text": "Constraints Liberate, Liberties Constrain",
-          "url": "https://news.ycombinator.com/item?id=12475646"
-        }
-      ],
-      "classic_speech": false,
-      "thumb": "https://i.ytimg.com/vi/GqmsQeSzMdw/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     },
